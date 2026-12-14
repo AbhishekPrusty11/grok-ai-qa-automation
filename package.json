@@ -1,0 +1,24 @@
+{
+  "name": "saucedemo-purchase-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright Page Object Model framework for the SauceDemo end-to-end purchase workflow.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:login": "playwright test tests/login.spec.js",
+    "test:inventory": "playwright test tests/inventory.spec.js",
+    "test:cart": "playwright test tests/cart.spec.js",
+    "test:checkout": "playwright test tests/checkout.spec.js",
+    "test:e2e": "playwright test tests/purchase.spec.js",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^18.0.10",
+    "reporting-labs": "^0.6.26"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

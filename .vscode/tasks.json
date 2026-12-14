@@ -1,0 +1,26 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run SauceDemo login tests",
+			"type": "shell",
+			"command": "npm run test:login",
+			"isBackground": false,
+			"group": "test"
+		},
+		{
+			"label": "Remove legacy test folders",
+			"type": "shell",
+			"command": "rmdir /s /q tests\\login && rmdir /s /q tests\\inventory && rmdir /s /q tests\\cart && rmdir /s /q tests\\checkout && rmdir /s /q tests\\e2e",
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Remove legacy test folder directories",
+			"type": "shell",
+			"command": "rmdir /s /q tests\\login; rmdir /s /q tests\\inventory; rmdir /s /q tests\\cart; rmdir /s /q tests\\checkout; rmdir /s /q tests\\e2e",
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
